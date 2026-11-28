@@ -1,0 +1,25 @@
+{
+ "iso": "PL",
+ "id": "PL",
+ "nom_fr": "Pologne",
+ "nom_source": "Polska",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 345694,
+   "md5": "ba965081228074487f85cbe78eef1dd3"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 352263,
+   "md5": "6110a22c515d5f4b13b3e0fc23040e0a",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

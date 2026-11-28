@@ -1,0 +1,25 @@
+{
+ "iso": "BH",
+ "id": "BH",
+ "nom_fr": "Bahreïn",
+ "nom_source": "Bahreïn",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 1758,
+   "md5": "eb4ffe53b1971ac6e61510b35d11186c"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 2253,
+   "md5": "db4f4d6ac27ed37184c691726e0b8e75",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

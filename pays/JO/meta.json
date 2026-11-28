@@ -1,0 +1,25 @@
+{
+ "iso": "JO",
+ "id": "JO",
+ "nom_fr": "Jordanie",
+ "nom_source": "Jordanie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 3757,
+   "md5": "0346a5d7301c4f6a44eb75d17f9215f3"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 4604,
+   "md5": "18f5aafbec53c0f9eb2f90eb68d7bdfd",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

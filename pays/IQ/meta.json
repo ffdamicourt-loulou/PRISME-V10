@@ -1,0 +1,25 @@
+{
+ "iso": "IQ",
+ "id": "IQ",
+ "nom_fr": "Irak",
+ "nom_source": "Irak",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 10206,
+   "md5": "edcaa642136194bf0923801575674972"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 12998,
+   "md5": "af85ab3dc9fc39817f0d8fd89f506586",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

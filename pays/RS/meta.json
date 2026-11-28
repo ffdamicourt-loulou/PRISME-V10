@@ -1,0 +1,25 @@
+{
+ "iso": "RS",
+ "id": "RS",
+ "nom_fr": "Serbie",
+ "nom_source": "Србија",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 217857,
+   "md5": "5a0698b60377c13bea9b54c1247adf6b"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 223028,
+   "md5": "f3272c25ed52e33c7906b7db7c5226a1",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

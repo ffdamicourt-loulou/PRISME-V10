@@ -1,0 +1,24 @@
+{
+ "iso": "SE",
+ "id": "SE",
+ "nom_fr": "Suède",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 157345,
+   "md5": "ae869ee306d87988301fd4bc3c729e17"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 192001,
+   "md5": "46558538211b3212e85004752e8bd3d3",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

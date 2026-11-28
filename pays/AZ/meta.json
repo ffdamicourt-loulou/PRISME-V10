@@ -1,0 +1,25 @@
+{
+ "iso": "AZ",
+ "id": "AZ",
+ "nom_fr": "Azerbaïdjan",
+ "nom_source": "Azerbaïdjan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 51307,
+   "md5": "ab36174aa95c65abdffe7add9f4b1835"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 56579,
+   "md5": "5a2667116227eea77279142038cba583",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

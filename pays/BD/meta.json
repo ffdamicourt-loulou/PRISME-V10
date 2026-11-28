@@ -1,0 +1,25 @@
+{
+ "iso": "BD",
+ "id": "BD",
+ "nom_fr": "Bangladesh",
+ "nom_source": "Bangladesh",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 20331,
+   "md5": "7b924b6335ea3ee08230f4cf191e1a04"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 28486,
+   "md5": "bc397b81443c4956149e9ea30e20442d",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

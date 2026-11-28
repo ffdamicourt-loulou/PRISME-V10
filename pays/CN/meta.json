@@ -1,0 +1,25 @@
+{
+ "iso": "CN",
+ "id": "CN",
+ "nom_fr": "Chine",
+ "nom_source": "Chine",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 163368,
+   "md5": "8c4c0a366b46400f89341fa059bdd033"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 241657,
+   "md5": "be77700adfa07ee4d5c71a3d0f5f9e5f",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "KH",
+ "id": "KH",
+ "nom_fr": "Cambodge",
+ "nom_source": "Cambodge",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 10490,
+   "md5": "1c88a9448e02699a2c29437e0cf3a2a4"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 14261,
+   "md5": "a620c0f231ef2b0491b0b46055ce6207",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "IL",
+ "id": "IL",
+ "nom_fr": "Israël",
+ "nom_source": "Israël",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 19931,
+   "md5": "2f0f876b55dc11fe59263c52a84c82b1"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 20854,
+   "md5": "ca1d619020c88764c17fa9e3aebdd41b",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

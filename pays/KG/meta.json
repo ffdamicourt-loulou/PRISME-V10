@@ -1,0 +1,25 @@
+{
+ "iso": "KG",
+ "id": "KG",
+ "nom_fr": "Kirghizistan",
+ "nom_source": "Kirghizistan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 18133,
+   "md5": "a36e0a9d5fa029cc9828c3b632244e47"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 24984,
+   "md5": "e15733e2e2a6033149289647e590a7ae",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

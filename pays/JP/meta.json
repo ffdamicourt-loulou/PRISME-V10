@@ -1,0 +1,25 @@
+{
+ "iso": "JP",
+ "id": "JP",
+ "nom_fr": "Japon",
+ "nom_source": "Japon",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 88155,
+   "md5": "0b643e25171e38aeeda41f839f43e5d5"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 130077,
+   "md5": "9175a38780e550bf4e1f85ddab25a351",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

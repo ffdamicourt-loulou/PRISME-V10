@@ -1,0 +1,25 @@
+{
+ "iso": "AF",
+ "id": "AF",
+ "nom_fr": "Afghanistan",
+ "nom_source": "Afghanistan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 18297,
+   "md5": "6c6c1d12383aec8b901146fc90a9723f"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 24927,
+   "md5": "48619f9e6e550c3088d76ac0adc6391f",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

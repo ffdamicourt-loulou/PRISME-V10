@@ -1,0 +1,25 @@
+{
+ "iso": "GE",
+ "id": "GE",
+ "nom_fr": "Géorgie",
+ "nom_source": "Géorgie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 44847,
+   "md5": "e22f9b7cbc260ff6dbac118541b468ec"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 93339,
+   "md5": "ef1e8cca821f0504353c4bfa4e01dc34",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "SK",
+ "id": "SK",
+ "nom_fr": "Slovaquie",
+ "nom_source": "Slovensko",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 225019,
+   "md5": "0e6d3f1648a9d51ef3041097633089f0"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 228506,
+   "md5": "4d38d932d1f5f11d19c9d56170b76081",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

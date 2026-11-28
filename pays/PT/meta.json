@@ -1,0 +1,25 @@
+{
+ "iso": "PT",
+ "id": "PT",
+ "nom_fr": "Portugal",
+ "nom_source": "Portugal",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 669013,
+   "md5": "aaa3c8d0ec534e1c72bca71953bbe1c4"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 593054,
+   "md5": "1babe21bbcfdb877918b124a3d48369f",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

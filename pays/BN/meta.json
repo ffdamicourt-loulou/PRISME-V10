@@ -1,0 +1,25 @@
+{
+ "iso": "BN",
+ "id": "BN",
+ "nom_fr": "Brunei",
+ "nom_source": "Brunei",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 1943,
+   "md5": "cc2fa53b78efd3a86ffb6320d0e2a9e4"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 2540,
+   "md5": "1a0713aa6a3641b827c47b6f840386d8",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

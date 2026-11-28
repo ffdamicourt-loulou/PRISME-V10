@@ -1,0 +1,25 @@
+{
+ "iso": "RU",
+ "id": "RU",
+ "nom_fr": "Russie",
+ "nom_source": "Russie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 434520,
+   "md5": "db00df0baae46577081ea155846654bb"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 928969,
+   "md5": "5b8af784872033fe92d6b1ba62dc4292",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

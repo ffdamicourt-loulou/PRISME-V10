@@ -1,0 +1,25 @@
+{
+ "iso": "IN",
+ "id": "IN",
+ "nom_fr": "Inde",
+ "nom_source": "Inde",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 75073,
+   "md5": "c47f8ea3fa63a8e671614e2891d7bebd"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 110308,
+   "md5": "9c8d4e56a9859e426179309771e7eaf9",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

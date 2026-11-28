@@ -1,0 +1,25 @@
+{
+ "iso": "IR",
+ "id": "IR",
+ "nom_fr": "Iran",
+ "nom_source": "Iran",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 31295,
+   "md5": "a3c6942167e7b645a13b4ab403279744"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 42512,
+   "md5": "696ad1c5b81b24826116b7668cc7719b",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

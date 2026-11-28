@@ -1,0 +1,25 @@
+{
+ "iso": "RO",
+ "id": "RO",
+ "nom_fr": "Roumanie",
+ "nom_source": "România",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 107952,
+   "md5": "a51fa03df08027e72607a3938c0353d9"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 114586,
+   "md5": "f21b733077973a7b0e5bf3dd5c1dc466",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

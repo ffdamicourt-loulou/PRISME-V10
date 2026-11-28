@@ -1,0 +1,25 @@
+{
+ "iso": "AE",
+ "id": "AE",
+ "nom_fr": "Émirats arabes unis",
+ "nom_source": "Émirats arabes unis",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 3466,
+   "md5": "0f405962799a816e2f3d6a4498a48702"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 4468,
+   "md5": "43223932195bb73cb9499b6bf9315836",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

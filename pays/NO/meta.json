@@ -1,0 +1,24 @@
+{
+ "iso": "NO",
+ "id": "NO",
+ "nom_fr": "Norvège",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 1119181,
+   "md5": "72390a9f75890ca9ef292c3f039d81eb"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 1303002,
+   "md5": "09394ed534ce813fbc91c662b30db53d",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

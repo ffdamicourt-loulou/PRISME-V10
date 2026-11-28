@@ -1,0 +1,25 @@
+{
+ "iso": "SI",
+ "id": "SI",
+ "nom_fr": "Slovénie",
+ "nom_source": "Slovenija",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 273415,
+   "md5": "45f0764cf20ebe8efe1c0c8c024cadcf"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 275860,
+   "md5": "bfb9cd5d7cd1309aa772e227868a59fd",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

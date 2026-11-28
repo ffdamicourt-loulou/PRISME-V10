@@ -1,0 +1,25 @@
+{
+ "iso": "AM",
+ "id": "AM",
+ "nom_fr": "Arménie",
+ "nom_source": "Arménie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 32581,
+   "md5": "677988d05862205dbb2bf817c8a7113b"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 35369,
+   "md5": "d9c29e884073ee87752c21bb4965339f",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

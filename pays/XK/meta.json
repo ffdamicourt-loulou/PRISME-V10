@@ -1,0 +1,25 @@
+{
+ "iso": "XK",
+ "id": "XK",
+ "nom_fr": "Kosovo",
+ "nom_source": "Kosova / Kosovo",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 99932,
+   "md5": "dce56c3d857a5a839e2b825b9b9f6475"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 101546,
+   "md5": "628eb9fa40632e36fcc23be01ff5866c",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

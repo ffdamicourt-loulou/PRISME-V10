@@ -1,0 +1,25 @@
+{
+ "iso": "UA",
+ "id": "UA",
+ "nom_fr": "Ukraine",
+ "nom_source": "Україна",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 114283,
+   "md5": "b334b0c3dbabcc226a66d2c5c994757c"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 240687,
+   "md5": "6fd78d3f5c95ee9ae6882f6a9288df78",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

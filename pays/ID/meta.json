@@ -1,0 +1,25 @@
+{
+ "iso": "ID",
+ "id": "ID",
+ "nom_fr": "Indonésie",
+ "nom_source": "Indonésie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 217138,
+   "md5": "b9e50186daa4f9f01b7ae6324255685a"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 326065,
+   "md5": "78c17c95f117b1c168bb231cc47d8f38",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}
