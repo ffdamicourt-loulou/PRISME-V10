@@ -1,0 +1,25 @@
+{
+ "iso": "KP",
+ "id": "KP",
+ "nom_fr": "Corée du Nord",
+ "nom_source": "Corée du Nord",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 18535,
+   "md5": "f3bb721e9ffa3e30ea095115e417339e"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 26491,
+   "md5": "ccb282f06300d59fd4ed097bd4eb990e",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

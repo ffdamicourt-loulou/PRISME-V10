@@ -1,0 +1,25 @@
+{
+ "iso": "KZ",
+ "id": "KZ",
+ "nom_fr": "Kazakhstan",
+ "nom_source": "Kazakhstan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 58918,
+   "md5": "ab3a9bba43e937e87618c6f6657c4a4c"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 79890,
+   "md5": "2b1ad96e938c90e4c9c782104f5d1c05",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

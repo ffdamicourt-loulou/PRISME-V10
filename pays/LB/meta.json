@@ -1,0 +1,25 @@
+{
+ "iso": "LB",
+ "id": "LB",
+ "nom_fr": "Liban",
+ "nom_source": "Liban",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 2507,
+   "md5": "bd45ac1971eb0260e271bfe51663900b"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 3277,
+   "md5": "03fe70d725d4d484ae7b163f76bfe1fa",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

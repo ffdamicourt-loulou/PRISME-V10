@@ -1,0 +1,25 @@
+{
+ "iso": "QA",
+ "id": "QA",
+ "nom_fr": "Qatar",
+ "nom_source": "Qatar",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 3155,
+   "md5": "21296a0f6605936fbe67c4497eacdafb"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 4162,
+   "md5": "b7523c056d8e2b35d6cd1137d7e7cc3a",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

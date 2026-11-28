@@ -1,0 +1,25 @@
+{
+ "iso": "MN",
+ "id": "MN",
+ "nom_fr": "Mongolie",
+ "nom_source": "Mongolie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 31353,
+   "md5": "ce0bf60989ccf6410e6ac6c17c42f285"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 41165,
+   "md5": "881fb28c389b968999d8c3ba9b9ad7d0",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

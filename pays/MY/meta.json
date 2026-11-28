@@ -1,0 +1,25 @@
+{
+ "iso": "MY",
+ "id": "MY",
+ "nom_fr": "Malaisie",
+ "nom_source": "Malaisie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 27998,
+   "md5": "180626f120ab914f49e15b54d3c85d66"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 39974,
+   "md5": "5f8d12f1c34a051a7309a2ecbc79943f",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

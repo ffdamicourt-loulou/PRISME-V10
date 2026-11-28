@@ -1,0 +1,25 @@
+{
+ "iso": "TR",
+ "id": "TR",
+ "nom_fr": "Turquie",
+ "nom_source": "Turquie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 38146,
+   "md5": "fafb8146c28a66a9c1495e219e6f7750"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 52474,
+   "md5": "64f6559283ca24cb01ee659bdd79d181",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

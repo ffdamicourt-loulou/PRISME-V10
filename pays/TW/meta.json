@@ -1,0 +1,25 @@
+{
+ "iso": "TW",
+ "id": "TW",
+ "nom_fr": "Taïwan",
+ "nom_source": "Taïwan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 5999,
+   "md5": "b1c6ac41b11d3c8a1f760367ca9d015e"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 8056,
+   "md5": "8c236471fb0f00746943185f53571edd",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "MV",
+ "id": "MV",
+ "nom_fr": "Maldives",
+ "nom_source": "Maldives",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 4239,
+   "md5": "f81c845a95828448200f9e639b58a904"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 6295,
+   "md5": "945826204a61eba5dfcbf656a9ddf9cf",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

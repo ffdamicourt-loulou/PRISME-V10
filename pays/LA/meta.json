@@ -1,0 +1,25 @@
+{
+ "iso": "LA",
+ "id": "LA",
+ "nom_fr": "Laos",
+ "nom_source": "Laos",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 17316,
+   "md5": "9363c2f4ce98f6d5011795f45be1a56e"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 23768,
+   "md5": "952453c617b6afef37185f4570c673dd",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

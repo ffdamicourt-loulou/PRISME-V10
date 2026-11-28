@@ -1,0 +1,25 @@
+{
+ "iso": "TJ",
+ "id": "TJ",
+ "nom_fr": "Tadjikistan",
+ "nom_source": "Tadjikistan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 16586,
+   "md5": "e4339382c200229ff66ab9c8ac0723ee"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 22924,
+   "md5": "79d2f6bc97526aea7f11e4b48987fbe6",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

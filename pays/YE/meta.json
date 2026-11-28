@@ -1,0 +1,25 @@
+{
+ "iso": "YE",
+ "id": "YE",
+ "nom_fr": "Yémen",
+ "nom_source": "Yémen",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 9935,
+   "md5": "2e6f3473c70c32f1159d91874bd2081d"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 13380,
+   "md5": "b1881df4f8ff5b747fb413ab8801c9d9",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

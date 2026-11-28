@@ -1,0 +1,25 @@
+{
+ "iso": "PK",
+ "id": "PK",
+ "nom_fr": "Pakistan",
+ "nom_source": "Pakistan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 28602,
+   "md5": "37c1499a884e44a91f606869c5941470"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 40165,
+   "md5": "00279520b074606b507fd06aba20b7d7",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

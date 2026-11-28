@@ -1,0 +1,25 @@
+{
+ "iso": "SG",
+ "id": "SG",
+ "nom_fr": "Singapour",
+ "nom_source": "Singapour",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 1137,
+   "md5": "69687ea1f6ae2673464ff4248b29f3a4"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 1595,
+   "md5": "c9899ab049e52b9e79fb0631a706c2a8",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

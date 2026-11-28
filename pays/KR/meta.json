@@ -1,0 +1,25 @@
+{
+ "iso": "KR",
+ "id": "KR",
+ "nom_fr": "Corée du Sud",
+ "nom_source": "Corée du Sud",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 32643,
+   "md5": "aa6efca0f8f2f8c34692e931611a8e8a"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 47515,
+   "md5": "06e0aa1cde1a2cedb59b28a3c3e6331f",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

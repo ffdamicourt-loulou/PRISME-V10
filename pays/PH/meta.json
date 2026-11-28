@@ -1,0 +1,25 @@
+{
+ "iso": "PH",
+ "id": "PH",
+ "nom_fr": "Philippines",
+ "nom_source": "Philippines",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 89047,
+   "md5": "39db228514417ebe84c2307479c88156"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 131290,
+   "md5": "aadc82befc47a6bf892d3093346dace0",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

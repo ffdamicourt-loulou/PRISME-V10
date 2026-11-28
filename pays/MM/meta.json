@@ -1,0 +1,25 @@
+{
+ "iso": "MM",
+ "id": "MM",
+ "nom_fr": "Myanmar",
+ "nom_source": "Myanmar",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 56659,
+   "md5": "5f2ab55f3961ed88486b7f9a266ec249"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 82738,
+   "md5": "30e7e6fb8585c5548453671fcb1fb5fd",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

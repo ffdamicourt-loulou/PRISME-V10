@@ -1,0 +1,25 @@
+{
+ "iso": "NP",
+ "id": "NP",
+ "nom_fr": "Népal",
+ "nom_source": "Népal",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 11200,
+   "md5": "2e78ba67cb42357ae7998b7871d37575"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 15435,
+   "md5": "320bf094ed5273ca45e8ccaa8fcf8dec",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

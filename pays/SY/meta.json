@@ -1,0 +1,25 @@
+{
+ "iso": "SY",
+ "id": "SY",
+ "nom_fr": "Syrie",
+ "nom_source": "Syrie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 6655,
+   "md5": "13f53b200d60fc38f7b1b1f7382196ab"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 8699,
+   "md5": "09ae0ffc868fc0b55ecee88edf761649",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

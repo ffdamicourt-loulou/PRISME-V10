@@ -1,0 +1,25 @@
+{
+ "iso": "KW",
+ "id": "KW",
+ "nom_fr": "Koweït",
+ "nom_source": "Koweït",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 2264,
+   "md5": "48a5d1615efbd53dea3429b876d8530d"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 2861,
+   "md5": "a432147e1285fa1b78b9bca89e7f11c6",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "VN",
+ "id": "VN",
+ "nom_fr": "Vietnam",
+ "nom_source": "Viêt Nam",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 32669,
+   "md5": "b6a99b2b21f20e44fb3c526f12c243d0"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 45779,
+   "md5": "990c3cc3bce77588dea1d78720bb4152",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

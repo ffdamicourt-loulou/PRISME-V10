@@ -1,0 +1,25 @@
+{
+ "iso": "SA",
+ "id": "SA",
+ "nom_fr": "Arabie saoudite",
+ "nom_source": "Arabie saoudite",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 24491,
+   "md5": "871f3fff9b524eb60158733a3f1c42d6"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 32916,
+   "md5": "2ea5518e13021d1fe3488ba6d6d058d1",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "TM",
+ "id": "TM",
+ "nom_fr": "Turkménistan",
+ "nom_source": "Turkménistan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 25652,
+   "md5": "781e8756203cca15ec2c1e95ea6579e9"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 52277,
+   "md5": "337412042075c20a2256a303fa180f1b",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

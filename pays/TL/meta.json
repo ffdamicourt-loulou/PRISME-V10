@@ -1,0 +1,25 @@
+{
+ "iso": "TL",
+ "id": "TL",
+ "nom_fr": "Timor oriental",
+ "nom_source": "Timor oriental",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 2844,
+   "md5": "cdea169b5d28a60c32a321c2fa9d99f1"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 3663,
+   "md5": "0fbf95c1660fe0ecca72d92ebf30e2ad",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

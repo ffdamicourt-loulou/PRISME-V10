@@ -1,0 +1,25 @@
+{
+ "iso": "UZ",
+ "id": "UZ",
+ "nom_fr": "Ouzbékistan",
+ "nom_source": "Ouzbékistan",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 25556,
+   "md5": "b4beaa1a846ac8ffd1714a8d444e5dab"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 43459,
+   "md5": "31fd958a5a5e7c477eae9ec8b9f03062",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

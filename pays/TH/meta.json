@@ -1,0 +1,25 @@
+{
+ "iso": "TH",
+ "id": "TH",
+ "nom_fr": "Thaïlande",
+ "nom_source": "Thaïlande",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 33257,
+   "md5": "928d3439e68c2b9a5b0fba349b3903bc"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 46423,
+   "md5": "5a576aec5cdde5e1880b6661b52382ec",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

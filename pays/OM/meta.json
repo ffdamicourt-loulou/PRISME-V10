@@ -1,0 +1,25 @@
+{
+ "iso": "OM",
+ "id": "OM",
+ "nom_fr": "Oman",
+ "nom_source": "Oman",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 4318,
+   "md5": "2611e88ef0d2d13a70d1018319be48be"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 5639,
+   "md5": "dd546715943ad12c6045d060509d2048",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}
