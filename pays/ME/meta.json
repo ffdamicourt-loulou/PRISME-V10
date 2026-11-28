@@ -1,0 +1,25 @@
+{
+ "iso": "ME",
+ "id": "ME",
+ "nom_fr": "Monténégro",
+ "nom_source": "Crna Gora / Црна Гора",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 71984,
+   "md5": "7e1c635d1d7a6ff58346ec05284c7f93"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 72972,
+   "md5": "59ee84188c28553198c5fd39854f96df",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

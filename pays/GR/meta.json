@@ -1,0 +1,25 @@
+{
+ "iso": "GR",
+ "id": "GR",
+ "nom_fr": "Grèce",
+ "nom_source": "Ελλάς",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 229360,
+   "md5": "926bf504255799a67bb6b6d3f8cca924"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 253369,
+   "md5": "766c890ef4f1745f3899652301316c9b",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

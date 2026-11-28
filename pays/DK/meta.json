@@ -1,0 +1,25 @@
+{
+ "iso": "DK",
+ "id": "DK",
+ "nom_fr": "Danemark",
+ "nom_source": "Danmark",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 1513668,
+   "md5": "ac012ace58adff4e3091de51a75f6a0b"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 1300940,
+   "md5": "9ad128ea67ef90afa43fd10350b52c7b",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "MK",
+ "id": "MK",
+ "nom_fr": "Macédoine du Nord",
+ "nom_source": "Северна Македонија",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 20895,
+   "md5": "be7d5ebf9a93436187f1d4de00d50324"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 22229,
+   "md5": "585c2b84fd203344bfbf434bf821e0ed",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

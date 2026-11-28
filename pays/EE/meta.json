@@ -1,0 +1,25 @@
+{
+ "iso": "EE",
+ "id": "EE",
+ "nom_fr": "Estonie",
+ "nom_source": "Eesti",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 54816,
+   "md5": "1f262d9f1e55e7072ab9db81e9b25d59"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 56430,
+   "md5": "053a69564f618e6f2af9b72a2496a80b",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

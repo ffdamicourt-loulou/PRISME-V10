@@ -1,0 +1,24 @@
+{
+ "iso": "IT",
+ "id": "IT",
+ "nom_fr": "Italie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 125988,
+   "md5": "2820648856d40c47fdf3d1706bab18bc"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 141636,
+   "md5": "bf7b6a2ad0ea3b81d5ae817ab3fa765a",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

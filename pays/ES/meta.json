@@ -1,0 +1,24 @@
+{
+ "iso": "ES",
+ "id": "ES",
+ "nom_fr": "Espagne",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 94803,
+   "md5": "03cd318eae8fe0e3ce5f58f100e0c098"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 106796,
+   "md5": "d31bcdf08730060ee2e0d4c9a1d2ff32",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

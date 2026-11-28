@@ -1,0 +1,25 @@
+{
+ "iso": "FR",
+ "id": "FR",
+ "nom_fr": "France",
+ "nom_source": "France",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 130507,
+   "md5": "9210254ffbd9e310ab6f3657b8b0760b"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 146815,
+   "md5": "172cbfafa8047df192e86e01de066fee",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

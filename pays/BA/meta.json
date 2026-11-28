@@ -1,0 +1,25 @@
+{
+ "iso": "BA",
+ "id": "BA",
+ "nom_fr": "Bosnie-Herzégovine",
+ "nom_source": "Bosna i Hercegovina / Босна и Херцеговина",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 143354,
+   "md5": "6ddfecca4be028e3e83f1f9eefa4150e"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 146577,
+   "md5": "7f2a97a95037384f4407848ec87aa919",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

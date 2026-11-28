@@ -1,0 +1,25 @@
+{
+ "iso": "HR",
+ "id": "HR",
+ "nom_fr": "Croatie",
+ "nom_source": "Croatie",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 90501,
+   "md5": "906873781186cf363e760550645446e9"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 101653,
+   "md5": "9abbdc9fa454bf9447f743839a54cc9d",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

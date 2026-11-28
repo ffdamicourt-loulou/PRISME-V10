@@ -1,0 +1,25 @@
+{
+ "iso": "LT",
+ "id": "LT",
+ "nom_fr": "Lituanie",
+ "nom_source": "Lietuva",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 242820,
+   "md5": "686a6485617498aa8106ff5ae2d84688"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 246693,
+   "md5": "f37744baff005442b9ae9dd33b57f652",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

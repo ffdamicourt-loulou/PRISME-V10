@@ -1,0 +1,25 @@
+{
+ "iso": "CH",
+ "id": "CH",
+ "nom_fr": "Suisse",
+ "nom_source": "Schweiz / Suisse / Svizzera / Svizra",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 281462,
+   "md5": "1c08750af5e819aa363a96cb058ff625"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 285692,
+   "md5": "a60ce4b3e7d686a1594cbec8c040b784",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

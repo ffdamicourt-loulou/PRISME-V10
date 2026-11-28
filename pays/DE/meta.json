@@ -1,0 +1,25 @@
+{
+ "iso": "DE",
+ "id": "DE",
+ "nom_fr": "Allemagne",
+ "nom_source": "Deutschland",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 745771,
+   "md5": "88d2a4d98a6d3a14782dd7d169e00b68"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 752890,
+   "md5": "3dcbc2b79d5191b51a0f79ddef66c440",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

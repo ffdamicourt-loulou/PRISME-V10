@@ -1,0 +1,25 @@
+{
+ "iso": "CY",
+ "id": "CY",
+ "nom_fr": "Chypre",
+ "nom_source": "Chypre",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 135367,
+   "md5": "2ccb3b10860bad29b7a865c7292f6081"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 136350,
+   "md5": "60ea8b0c5c021d6bd0158f6100cab332",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

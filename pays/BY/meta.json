@@ -1,0 +1,25 @@
+{
+ "iso": "BY",
+ "id": "BY",
+ "nom_fr": "Biélorussie",
+ "nom_source": "Беларусь",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 286319,
+   "md5": "d8a9a3fd658e9616d19ace730cf5fa14"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 295759,
+   "md5": "fdb018b71b82665dd6ea1ecefcf26e3c",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

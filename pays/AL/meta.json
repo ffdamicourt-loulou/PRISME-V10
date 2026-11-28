@@ -1,0 +1,25 @@
+{
+ "iso": "AL",
+ "id": "AL",
+ "nom_fr": "Albanie",
+ "nom_source": "Shqipëria",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 48810,
+   "md5": "55c56f91ed846a5fc2c7a517a3cb6fbc"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 50088,
+   "md5": "f9bbd232ae4bdafff4de5ad8c8423f7b",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "HU",
+ "id": "HU",
+ "nom_fr": "Hongrie",
+ "nom_source": "Magyarország",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 199761,
+   "md5": "d99989ead210b5caee47c7679a6bacd1"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 205101,
+   "md5": "ff1b819f1bed4e45b693b131162612f9",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "iso": "IS",
+ "id": "IS",
+ "nom_fr": "Islande",
+ "nom_source": "Ísland",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 1194741,
+   "md5": "854aebd288def2e1b20784009e79db65"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 1113546,
+   "md5": "3f5c6824546e88c94960ec41a092b2a9",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

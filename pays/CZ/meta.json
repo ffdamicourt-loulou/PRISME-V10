@@ -1,0 +1,25 @@
+{
+ "iso": "CZ",
+ "id": "CZ",
+ "nom_fr": "Tchéquie",
+ "nom_source": "Česko",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 586905,
+   "md5": "909dcfeb3a43defb9176ed1e9c996c76"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 590953,
+   "md5": "aff23fc738228e6b8bd7b0ef13b5fbc7",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

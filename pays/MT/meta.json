@@ -1,0 +1,25 @@
+{
+ "iso": "MT",
+ "id": "MT",
+ "nom_fr": "Malte",
+ "nom_source": "Malta",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 3880,
+   "md5": "8043a099d3568630cdbdfde806bc8919"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 4018,
+   "md5": "5aed5abb341e2da5e6e4d9481d567960",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

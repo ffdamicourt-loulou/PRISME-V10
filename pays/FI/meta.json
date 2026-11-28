@@ -1,0 +1,25 @@
+{
+ "iso": "FI",
+ "id": "FI",
+ "nom_fr": "Finlande",
+ "nom_source": "Suomi / Finland",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 478306,
+   "md5": "a94ab30315165596770a4ce65a1c1f85"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 503800,
+   "md5": "984765abf380f5a356c957b6cbaa3ee0",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

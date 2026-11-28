@@ -1,0 +1,25 @@
+{
+ "iso": "LV",
+ "id": "LV",
+ "nom_fr": "Lettonie",
+ "nom_source": "Latvija",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 187005,
+   "md5": "6584ae9ea5f9333636c28df9b5c8b695"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 190913,
+   "md5": "533eab92368c622921bcd5a70a070668",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

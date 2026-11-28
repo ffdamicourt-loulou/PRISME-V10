@@ -1,0 +1,25 @@
+{
+ "iso": "BG",
+ "id": "BG",
+ "nom_fr": "Bulgarie",
+ "nom_source": "България",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 113947,
+   "md5": "062dba8986cb955a1c2426c28aae2c1e"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 117350,
+   "md5": "f6eb9096428d8c4c0ca2f65f5cb4fe2a",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

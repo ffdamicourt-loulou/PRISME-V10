@@ -1,0 +1,25 @@
+{
+ "iso": "AT",
+ "id": "AT",
+ "nom_fr": "Autriche",
+ "nom_source": "Österreich",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 612033,
+   "md5": "376757f1f71d1897e1cafbf9cb4583c8"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 616088,
+   "md5": "48a31a3b284495097c39f74cbf66381e",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

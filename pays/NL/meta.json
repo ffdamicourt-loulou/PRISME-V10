@@ -1,0 +1,25 @@
+{
+ "iso": "NL",
+ "id": "NL",
+ "nom_fr": "Pays-Bas",
+ "nom_source": "Nederland",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 159154,
+   "md5": "11a26778828385fcb2fffccf401076f7"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 161613,
+   "md5": "36d0fe8bf57216b32f9cdc941852c028",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

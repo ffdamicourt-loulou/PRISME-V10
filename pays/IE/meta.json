@@ -1,0 +1,25 @@
+{
+ "iso": "IE",
+ "id": "IE",
+ "nom_fr": "Irlande",
+ "nom_source": "Éire / Ireland",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 1732392,
+   "md5": "46c996241d833ceb30fb6906565a0f3f"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 1445812,
+   "md5": "7c6d56c448f24d02c1059a650d667ba5",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

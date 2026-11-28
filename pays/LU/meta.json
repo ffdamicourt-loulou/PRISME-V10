@@ -1,0 +1,25 @@
+{
+ "iso": "LU",
+ "id": "LU",
+ "nom_fr": "Luxembourg",
+ "nom_source": "Lëtzebuerg",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 89036,
+   "md5": "2c9f205774a582f9966f96d557d91319"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 89992,
+   "md5": "7b8890e5e852ba42887e16ce84e869f5",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

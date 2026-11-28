@@ -1,0 +1,25 @@
+{
+ "iso": "BE",
+ "id": "BE",
+ "nom_fr": "Belgique",
+ "nom_source": "België / Belgique / Belgien",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 252029,
+   "md5": "db7e593db2c1e1c23a7960900eaeffdb"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 254967,
+   "md5": "0de18510737fa9a612b5a3d832636f72",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

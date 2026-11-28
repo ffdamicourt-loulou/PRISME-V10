@@ -1,0 +1,25 @@
+{
+ "iso": "MD",
+ "id": "MD",
+ "nom_fr": "Moldavie",
+ "nom_source": "Moldova",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 70836,
+   "md5": "4e02eebcb04552a8ce2113211864d426"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 75581,
+   "md5": "7b2b5933dda4bc3006d7fef44dd50cd0",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}

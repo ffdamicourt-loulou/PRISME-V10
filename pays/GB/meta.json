@@ -1,0 +1,24 @@
+{
+ "iso": "GB",
+ "id": "GB",
+ "nom_fr": "Royaume-Uni",
+ "version": "référence -REVISION-2811c (28/11/2026)",
+ "contenu": {
+  "fin": {
+   "fichier": "data/fin.json.gz",
+   "octets": 397083,
+   "md5": "9efd620f35d0e1a690fd0122d4de7c5c"
+  },
+  "lod": {
+   "fichier": "data/lod.json.gz",
+   "octets": 441017,
+   "md5": "5c3b46f0ad239fcf19a1be517285d1f9",
+   "niveaux": 3
+  }
+ },
+ "a_venir": [
+  "regions/",
+  "departements/",
+  "villes/"
+ ]
+}
