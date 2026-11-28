@@ -1,0 +1,536 @@
+[
+ {
+  "id": "AL",
+  "nom_fr": "Albanie",
+  "octets": 100074,
+  "md5": "8a0ef9dac6903301154356e80f406b79"
+ },
+ {
+  "id": "AT",
+  "nom_fr": "Autriche",
+  "octets": 1229545,
+  "md5": "e448443a3311e2d786118e23f9a3dfcd"
+ },
+ {
+  "id": "BA",
+  "nom_fr": "Bosnie-Herzégovine",
+  "octets": 291326,
+  "md5": "b0279db0682f6535b5f18af90cb34921"
+ },
+ {
+  "id": "BE",
+  "nom_fr": "Belgique",
+  "octets": 508280,
+  "md5": "c5c17aca1e5e581ac5ae40c25e89137e"
+ },
+ {
+  "id": "BG",
+  "nom_fr": "Bulgarie",
+  "octets": 232549,
+  "md5": "4aab0359474219554bfaffff6baa3ba1"
+ },
+ {
+  "id": "BY",
+  "nom_fr": "Biélorussie",
+  "octets": 583427,
+  "md5": "dfea09416c3234b9f826f30d42d4c387"
+ },
+ {
+  "id": "CH",
+  "nom_fr": "Suisse",
+  "octets": 568483,
+  "md5": "922103d9f320130d878c3007eef696e7"
+ },
+ {
+  "id": "CY",
+  "nom_fr": "Chypre",
+  "octets": 272838,
+  "md5": "665f92416f55f4b38f6c190df681ff72"
+ },
+ {
+  "id": "CZ",
+  "nom_fr": "Tchéquie",
+  "octets": 1179284,
+  "md5": "c1d3ce0fda5c4385b36eacfb7c6bcef6"
+ },
+ {
+  "id": "DE",
+  "nom_fr": "Allemagne",
+  "octets": 1500156,
+  "md5": "adc89d64febb073617880b1a7effef38"
+ },
+ {
+  "id": "DK",
+  "nom_fr": "Danemark",
+  "octets": 2816269,
+  "md5": "82220b6ea1d7116856dc1919df214ecb"
+ },
+ {
+  "id": "EE",
+  "nom_fr": "Estonie",
+  "octets": 112501,
+  "md5": "fdd951fec36a5671c228c417013f1ad4"
+ },
+ {
+  "id": "ES",
+  "nom_fr": "Espagne",
+  "octets": 202147,
+  "md5": "bc7e630f667f8f9afc1cc973a3f6f744"
+ },
+ {
+  "id": "FI",
+  "nom_fr": "Finlande",
+  "octets": 983511,
+  "md5": "ef63e9f2dd14cc2a1947542b67f5f892"
+ },
+ {
+  "id": "FR",
+  "nom_fr": "France",
+  "octets": 277777,
+  "md5": "5d74301de90e936d0ec959ee13972937"
+ },
+ {
+  "id": "GB",
+  "nom_fr": "Royaume-Uni",
+  "octets": 839158,
+  "md5": "49d56f66fd2dcb61084dabc46a4e42c4"
+ },
+ {
+  "id": "GR",
+  "nom_fr": "Grèce",
+  "octets": 483179,
+  "md5": "03b82788c665f80af42354d2e5e1a2b4"
+ },
+ {
+  "id": "HR",
+  "nom_fr": "Croatie",
+  "octets": 192486,
+  "md5": "40215d16dfd354865d8ac6619e281e47"
+ },
+ {
+  "id": "HU",
+  "nom_fr": "Hongrie",
+  "octets": 406175,
+  "md5": "feabd12f8a321547993531ad0226bfeb"
+ },
+ {
+  "id": "IE",
+  "nom_fr": "Irlande",
+  "octets": 3179982,
+  "md5": "2be36b0f36840a6c412d53e1595d6c4e"
+ },
+ {
+  "id": "IS",
+  "nom_fr": "Islande",
+  "octets": 2309902,
+  "md5": "da1cb31a6e425051519280c8679755c3"
+ },
+ {
+  "id": "IT",
+  "nom_fr": "Italie",
+  "octets": 268377,
+  "md5": "5eae39ff8a2959c3f06ec50177663da7"
+ },
+ {
+  "id": "LT",
+  "nom_fr": "Lituanie",
+  "octets": 490832,
+  "md5": "094faea37d0f22f8f8a884f5b0eeedc6"
+ },
+ {
+  "id": "LU",
+  "nom_fr": "Luxembourg",
+  "octets": 180280,
+  "md5": "b246f5a68a0436c3f9ffdae58f4e6d64"
+ },
+ {
+  "id": "LV",
+  "nom_fr": "Lettonie",
+  "octets": 379222,
+  "md5": "3b0c6055ccb69aed3b3bc45a478fe700"
+ },
+ {
+  "id": "MD",
+  "nom_fr": "Moldavie",
+  "octets": 147689,
+  "md5": "815f87a0472cb5002609e777708167f1"
+ },
+ {
+  "id": "ME",
+  "nom_fr": "Monténégro",
+  "octets": 146175,
+  "md5": "20771d2bca80cac9643efc5e1409909f"
+ },
+ {
+  "id": "MK",
+  "nom_fr": "Macédoine du Nord",
+  "octets": 44257,
+  "md5": "e8214c6c3ccdc6893c3607de16a78415"
+ },
+ {
+  "id": "MT",
+  "nom_fr": "Malte",
+  "octets": 8581,
+  "md5": "83cda9018abf79eaff2ef8208937d9ca"
+ },
+ {
+  "id": "NL",
+  "nom_fr": "Pays-Bas",
+  "octets": 322027,
+  "md5": "3c4722c974c3a72550a23db50900b86c"
+ },
+ {
+  "id": "NO",
+  "nom_fr": "Norvège",
+  "octets": 2423811,
+  "md5": "e83925865dfc45e9451aa6fa294c6d18"
+ },
+ {
+  "id": "PL",
+  "nom_fr": "Pologne",
+  "octets": 699334,
+  "md5": "ae6045afbedd18f23db903d60b8c9421"
+ },
+ {
+  "id": "PT",
+  "nom_fr": "Portugal",
+  "octets": 1263527,
+  "md5": "f7fe1c3539ee15d21eeaebd893f83c29"
+ },
+ {
+  "id": "RO",
+  "nom_fr": "Roumanie",
+  "octets": 223828,
+  "md5": "d1d294e5cef08b23b15482be2d1b65d0"
+ },
+ {
+  "id": "RS",
+  "nom_fr": "Serbie",
+  "octets": 442186,
+  "md5": "7eb5efebc8c957daec19d49f8aff5108"
+ },
+ {
+  "id": "RU",
+  "nom_fr": "Russie",
+  "octets": 1347550,
+  "md5": "e649b8deeec2d3dbfbefe65d11a98c23"
+ },
+ {
+  "id": "SE",
+  "nom_fr": "Suède",
+  "octets": 349243,
+  "md5": "248fe54613dde0baa4e58634c22b8479"
+ },
+ {
+  "id": "SI",
+  "nom_fr": "Slovénie",
+  "octets": 550625,
+  "md5": "0f66e320f78470aa98d4fd548ca86908"
+ },
+ {
+  "id": "SK",
+  "nom_fr": "Slovaquie",
+  "octets": 454880,
+  "md5": "b61814aef25ee01ca623ee6e2c40f543"
+ },
+ {
+  "id": "UA",
+  "nom_fr": "Ukraine",
+  "octets": 356295,
+  "md5": "840629dd710572915b43e9c1381aeeea"
+ },
+ {
+  "id": "XK",
+  "nom_fr": "Kosovo",
+  "octets": 202728,
+  "md5": "f51705bb9926093d2f2214113de0fcc9"
+ },
+ {
+  "id": "AE",
+  "nom_fr": "Émirats arabes unis",
+  "octets": 8927,
+  "md5": "a3ffff1db54bb54d57d4831b44ffe6bd"
+ },
+ {
+  "id": "AF",
+  "nom_fr": "Afghanistan",
+  "octets": 44286,
+  "md5": "a32ed097414e9776502ef78db35c98f3"
+ },
+ {
+  "id": "AM",
+  "nom_fr": "Arménie",
+  "octets": 69117,
+  "md5": "7553fda9a18ae7f8131ccda56d9d0d01"
+ },
+ {
+  "id": "AZ",
+  "nom_fr": "Azerbaïdjan",
+  "octets": 109148,
+  "md5": "5b65e736822ce159dc8a7f034d5cfb19"
+ },
+ {
+  "id": "BD",
+  "nom_fr": "Bangladesh",
+  "octets": 49866,
+  "md5": "7c51741a7a85471d3daaac7492457bdb"
+ },
+ {
+  "id": "BH",
+  "nom_fr": "Bahreïn",
+  "octets": 4964,
+  "md5": "9eda087889a32c7a88d0a41d3491d25c"
+ },
+ {
+  "id": "BN",
+  "nom_fr": "Brunei",
+  "octets": 5445,
+  "md5": "ee0af7012754c93c97e4bbfd632a153d"
+ },
+ {
+  "id": "BT",
+  "nom_fr": "Bhoutan",
+  "octets": 9470,
+  "md5": "159b1824288532bfcd822bada9034fff"
+ },
+ {
+  "id": "CN",
+  "nom_fr": "Chine",
+  "octets": 406238,
+  "md5": "8bcf1f70ac2ad32a59fe2df208a41382"
+ },
+ {
+  "id": "GE",
+  "nom_fr": "Géorgie",
+  "octets": 139446,
+  "md5": "92463333290a5d2df83e74b24ba61ac0"
+ },
+ {
+  "id": "ID",
+  "nom_fr": "Indonésie",
+  "octets": 544505,
+  "md5": "43dc5122c3c9b03b7337c81425dd80bc"
+ },
+ {
+  "id": "IL",
+  "nom_fr": "Israël",
+  "octets": 41702,
+  "md5": "551bf8f213592cb1076b0dd43b2c2277"
+ },
+ {
+  "id": "IN",
+  "nom_fr": "Inde",
+  "octets": 186602,
+  "md5": "f608cbdd5155020de4ca75329b1aa7bb"
+ },
+ {
+  "id": "IQ",
+  "nom_fr": "Irak",
+  "octets": 24210,
+  "md5": "51dcf7cabd23a4373a6ee863f8dbc993"
+ },
+ {
+  "id": "IR",
+  "nom_fr": "Iran",
+  "octets": 74890,
+  "md5": "6fb05dfc18f7c615c844359a165d9be9"
+ },
+ {
+  "id": "JO",
+  "nom_fr": "Jordanie",
+  "octets": 9294,
+  "md5": "927f632db61e8eac863d0194e73ff41c"
+ },
+ {
+  "id": "JP",
+  "nom_fr": "Japon",
+  "octets": 219497,
+  "md5": "229b11e64326aa5bbfea222cb266d0a0"
+ },
+ {
+  "id": "KG",
+  "nom_fr": "Kirghizistan",
+  "octets": 44136,
+  "md5": "dbae31e4e9f52d2919863ac3257a8c37"
+ },
+ {
+  "id": "KH",
+  "nom_fr": "Cambodge",
+  "octets": 25730,
+  "md5": "03c269f1bf9a0a8071fe0f1977ec988f"
+ },
+ {
+  "id": "KP",
+  "nom_fr": "Corée du Nord",
+  "octets": 46029,
+  "md5": "0b6e41d67aceef15b9bb3bffabd05d2b"
+ },
+ {
+  "id": "KR",
+  "nom_fr": "Corée du Sud",
+  "octets": 81351,
+  "md5": "0984106ce654666c8661fc0a7fcaefc6"
+ },
+ {
+  "id": "KW",
+  "nom_fr": "Koweït",
+  "octets": 6096,
+  "md5": "59698a416524960cc4711700c0d0da34"
+ },
+ {
+  "id": "KZ",
+  "nom_fr": "Kazakhstan",
+  "octets": 139804,
+  "md5": "dc3d02ee4cc0ce60f301569e5d663f06"
+ },
+ {
+  "id": "LA",
+  "nom_fr": "Laos",
+  "octets": 42066,
+  "md5": "6d5f98f58384842d8ff6c4102961ff7c"
+ },
+ {
+  "id": "LB",
+  "nom_fr": "Liban",
+  "octets": 6751,
+  "md5": "ef05605e9e1f09201ad84973a7b1fa51"
+ },
+ {
+  "id": "MM",
+  "nom_fr": "Myanmar",
+  "octets": 140603,
+  "md5": "55be4f062854144951b3bdb0ee5e6951"
+ },
+ {
+  "id": "MN",
+  "nom_fr": "Mongolie",
+  "octets": 73574,
+  "md5": "332759d9c0ddd69b726457538e80dbf3"
+ },
+ {
+  "id": "MV",
+  "nom_fr": "Maldives",
+  "octets": 11500,
+  "md5": "6ed8412a1d12996b41259a33720b4b81"
+ },
+ {
+  "id": "MY",
+  "nom_fr": "Malaisie",
+  "octets": 69049,
+  "md5": "271243e7afb4570e51fa58297d658011"
+ },
+ {
+  "id": "NP",
+  "nom_fr": "Népal",
+  "octets": 27630,
+  "md5": "ecdc2fb5ff882646fb37ab66bb9332db"
+ },
+ {
+  "id": "OM",
+  "nom_fr": "Oman",
+  "octets": 10917,
+  "md5": "dde07c8606aac632dbd0a103493ec3a6"
+ },
+ {
+  "id": "PH",
+  "nom_fr": "Philippines",
+  "octets": 221612,
+  "md5": "f5ae7b066c0b4053103d54793daf8b11"
+ },
+ {
+  "id": "PK",
+  "nom_fr": "Pakistan",
+  "octets": 69838,
+  "md5": "fb6f46c3a8d5602fd7cdbc8241782a6f"
+ },
+ {
+  "id": "QA",
+  "nom_fr": "Qatar",
+  "octets": 8288,
+  "md5": "94d35b257b4e9c7381e4d8c0c8518297"
+ },
+ {
+  "id": "RUA",
+  "nom_fr": "Russie",
+  "octets": 3872488,
+  "md5": "927e31cf6a9e74e6e34536657e2a166f"
+ },
+ {
+  "id": "SA",
+  "nom_fr": "Arabie saoudite",
+  "octets": 58501,
+  "md5": "9655c6561f3c5a9c00e9d43675171839"
+ },
+ {
+  "id": "SG",
+  "nom_fr": "Singapour",
+  "octets": 3687,
+  "md5": "ac2d21a6b277518203a2a682ca37b99d"
+ },
+ {
+  "id": "SY",
+  "nom_fr": "Syrie",
+  "octets": 16342,
+  "md5": "4775ecc1e77b104bb53039e8a8d9fd18"
+ },
+ {
+  "id": "TH",
+  "nom_fr": "Thaïlande",
+  "octets": 80909,
+  "md5": "2c90cb82d2aa32c853de317860d6a017"
+ },
+ {
+  "id": "TJ",
+  "nom_fr": "Tadjikistan",
+  "octets": 40500,
+  "md5": "365565a7f3d36ad4e9ce67b5ecf8f1c4"
+ },
+ {
+  "id": "TL",
+  "nom_fr": "Timor oriental",
+  "octets": 7495,
+  "md5": "d450404ffa10b474eb66e8eda1ae82f0"
+ },
+ {
+  "id": "TM",
+  "nom_fr": "Turkménistan",
+  "octets": 77142,
+  "md5": "6fa4913c0e7bc4d3ee122743d110a3f4"
+ },
+ {
+  "id": "TR",
+  "nom_fr": "Turquie",
+  "octets": 91803,
+  "md5": "5fa0b258fcd9eb32a53d899a747ec89b"
+ },
+ {
+  "id": "TW",
+  "nom_fr": "Taïwan",
+  "octets": 15076,
+  "md5": "7616a2ec8d77cf0305a96c70ea6c0d97"
+ },
+ {
+  "id": "UZ",
+  "nom_fr": "Ouzbékistan",
+  "octets": 68822,
+  "md5": "f36762323e981b45818150ec627df818"
+ },
+ {
+  "id": "VN",
+  "nom_fr": "Vietnam",
+  "octets": 79634,
+  "md5": "b266efca3fb0f2cb111cbcf1507f5f44"
+ },
+ {
+  "id": "YE",
+  "nom_fr": "Yémen",
+  "octets": 24328,
+  "md5": "65b24cb9047e90d9f33b2052168d9ce2"
+ },
+ {
+  "id": "_couches-russie",
+  "nom_fr": "Couches Russie",
+  "octets": 2104749,
+  "md5": "0b96e13b0bfacfe35f4e4c1a5d0ec302"
+ }
+]
