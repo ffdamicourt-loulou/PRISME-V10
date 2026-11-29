@@ -31,3 +31,13 @@ Régions/départements/villes : dossiers vides prêts dans chaque package.
 - /home/user/afrique purgé à chaque reset → lists/ + out/ + pays/ sont dans artifacts/afrique (persistant). data/ retéléchargeable via dlaf.sh.
 - Stockage artefacts : limite stricte (~500 Mo) → garder artifacts < ~400 Mo ; purge v9 doublons faite le 28/11 (132 Mo restants).
 - af1.js écrit blocs/ → mkdir blocs AVANT (sinon ENOENT à la fin, out/final déjà écrit).
+
+## 29/11 (suite) — CORRECTION ZONES BLANCHES (photo Fabrice) TERMINÉE
+Diagnostic (af-fill2.js, scan raster 0.01° + attribution BFS aux blocs adjacents) :
+1. Sahara central (106 452 km², centre 9.32E 24.17N) : trou réel de couverture hyperknot aux frontières DZ/LY/NE. Comblé par rustines corridor (façon Asie apatch.js) : af-patch.js (= apatch.js, A=afrique) → DZ +63 449 km², LY +16 767, NE +7 876, ajoutés à final + blocs + LOD (L1 si ≥400 DP 0.03, L2 si ≥25 DP 0.008, L3 DP 0.0005), corridors archivés patches/<ISO>-corridor.geojson. Re-scan : plus que des micro-îlots ≤9 km².
+2. Ghana : bloc incomplet (62 % aire, hyperknot n'avait que 10/16 régions). 6 relations OSM récupérées (10211892 GH-OT, 10212837 GH-NE, 10212838 GH-SV, 10212839 GH-BE, 10212840 GH-AF, 10212841 GH-WN) via api.openstreetmap.org/api/0.6/relation/ID/full + osmrel2geojson.js → af1 GH refait : 1 boucle, aire 245 253 km², sondes Kumasi/BonoEst/Oti TERRE.
+3. Ilemi (SS/KE, 3 302 + 69 km²) : comblé (SS +1 809+47 km², KE +1 448+22). Lac Turkana (7 537 km²) et lac Abbe (346 km²) = EAU, NON comblés (normal). Vallée du Nil EG/SD (W3b) = eau, gardée.
+Packages refaits + re-push GitHub pays/{GH,DZ,LY,NE,SS,KE}/ (commit 7b9b3528). PIÈGE : mauvais push initial vers afrique/pays/<ISO>/data/ (structure GitHub = pays/<ISO>/ à plat) → 30 fichiers supprimés (delete_file), arborescence afrique/ purgée.
+Cartes régénérées : afrique-v10-fin.html (826 317 o) + afrique-v10-lod.html (1 179 737 o), bbox -25.36..63.50 / -37.20..40.56.
+PIÈGE : afprobe pair/impair → faux EAU quand un point est dans le corridor + un autre fragment (rendu SVG = nonzero, correct). Vérifier avec règle nonzero en cas de doute.
+Outil : af-fill2.js ISO-fenêtre scan trous (vectorisation Int32Array, dv, tri ids.sort()).
