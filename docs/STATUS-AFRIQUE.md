@@ -66,3 +66,12 @@ Repack + push GitHub : pays/{GH,UG,CD,ZM,KE,ET,BI,RW,SD,DJ,LY,NE,EG,ZW,MW,MZ,TZ,
 - LOD L1 : tol 0.03 -> 0.012 (tue les liseres blancs du niveau monde). aflod + afpack rejoues pour les 54 pays.
 - Diagnostic cle : les trous Somalie des scans BORDKEEP etaient des slivers marins (cote plus a l'ouest qu'intuitivement) -> toujours verifier un BLANC contre une ville reelle avant patch.
 - Livre : 54 paquets pays/ + cartes/afrique-v10-fin.html (1,04 Mo) + cartes/afrique-v10-lod.html (792 Ko, DEC=2 pour passer la limite memoire 16 MiB du push ; le HTML plein 1,54 Mo ne passe pas).
+
+## Tour 4 — TEST MAROC : reconstruction OSM exacte (29/11 soir)
+- Constat utilisateur : cartes Asie/Europe ~25 Mo vs Afrique 1,5 Mo. Diagnostic : tolerances LOD identiques (aflod=alod), L3 sans simplification ; la cause = densite des sources (blocs afrique ~196k pts au total) + grille a1.js 0.002 deg + DP 0.0025, et non un algo plus agressif. Europe = anneaux exacts eps 0.0003.
+- MAROC reconstruit depuis OSM relation 3630439 (proper, sans WS) : mkmaroc.js (jonction tolerante 0.02, corde maritime Al Hoceima 0.13 deg - en pleine mer, cote a 35.23 vs corde a 35.40), coupe WS (ligne 27.66 OSM reutilisee), mkblock.js anneaux exacts SANS DP : 2392 pts (incl WS!) -> 5879 pts (proper seul), 106 Ko gz.
+- BONUS : l'ancien bloc MA couvrait AUSSI le Sahara occidental (bbox jusqu'a 21.24N) -> chevauchement avec EH corrige. MA et EH sont maintenant disjoints.
+- Sondes 11/11 OK (Rabat, Casablanca, Marrakech, Agadir, Fes, Tanger, Oujda, Tarfaya dedans ; Laayoune/Dakhla -> EH, Oran -> DZ, Tindouf -> DZ, Nouakchott -> MR).
+- LOD MA : L1 216 / L2 300 / L3 5879 pts. aflod OK 54 pays. Cartes regenerees : fin 1 065 369 o ; lod 1 565 623 o ; d2 787 163 o.
+- Pousse GitHub : pays/MA (fin, lod, meta), cartes/afrique-v10-fin.html, cartes/afrique-v10-lod.html. Verifie raw 200 + md5.
+- Gain mesure : ~4x plus de points sur le Maroc propre, fidelite OSM maximale (plus de grille 220 m). Methodes generalisables aux 54 pays via mkmaroc.js (relations nationales) - mais chaque pays a ses pieges (fentes maritimes, enclaves, revendications).
