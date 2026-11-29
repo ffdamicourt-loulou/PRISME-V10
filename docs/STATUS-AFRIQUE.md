@@ -41,3 +41,19 @@ Packages refaits + re-push GitHub pays/{GH,DZ,LY,NE,SS,KE}/ (commit 7b9b3528). P
 Cartes régénérées : afrique-v10-fin.html (826 317 o) + afrique-v10-lod.html (1 179 737 o), bbox -25.36..63.50 / -37.20..40.56.
 PIÈGE : afprobe pair/impair → faux EAU quand un point est dans le corridor + un autre fragment (rendu SVG = nonzero, correct). Vérifier avec règle nonzero en cas de doute.
 Outil : af-fill2.js ISO-fenêtre scan trous (vectorisation Int32Array, dv, tri ids.sort()).
+
+## 29/11 (2e tour) — LACS ET ZONES BLANCHES COMBLÉS (photo Fabrice 2)
+Cause racine des blancs restants : les GRANDS LACS absents du source hyperknot + scan qui ignorait silencieusement les clusters touchant le bord de fenêtre (lacs connectés aux rivières). Outil afvecscan.js (winding nonzero par ps = rendu SVG exact) + BORDKEEP=1.
+Comblés (af-patch.js, anneaux attribués par BFS aux blocs adjacents) :
+- lac Victoria 67 405 km2 (TZ +69 anneaux, UG +71, KE +16)
+- lac Malawi 31 039 km2 (MW +3, TZ +1, MZ +1)
+- lac Nasser principal 6 207 km2 (EG +20 anneaux dont vallée du Nil, SD +2)
+- lac Kivu 2 331 km2 (CD +5, RW +1) + résidu 62 km2 (CD/RW)
+- lac Abbe 207 km2 (ET +1, DJ +1) [tour 1 : seul le tour du lac était couvert]
+- Zambèze/Kariba 3 610 km2 (ZM +2, ZW +4)
+- Sahara DZ/LY/NE : trous ré-attribués via VRAIES frontières OSM (relations 192756/192758/192786) : 99,97 % Algérie (DZ +88 044 km2) ; l'intersection Niger/Libye/Algérie re-scannée : propre (micro-lots <=5 km2)
+- micro-lambeaux UG/KE/CD/RW/ET/BI/SD/EG (3-40 km2 chacun)
+Vérifié BLANC->COUVERT (sondes winding) : Victoria, Malawi, Nasser, Kivu, Zambèze, Kariba, Ghana, Sahara, Abbe, Albert, Edward, Mweru, Turkana.
+CG (Congo-Brazzaville) : scanné, AUCUN trou terrestre >6 km2 (les blancs vus = océan + estuaire, normal).
+Finesse : Afrique = Asie (DP 0.0025, LOD L1 0.03/L2 0.008/L3 fin) ; EUROPE plus fine (anneaux admin exacts eps 0.0003). 53/53 packages ont 3 niveaux LOD.
+Repack + push GitHub : pays/{GH,UG,CD,ZM,KE,ET,BI,RW,SD,DJ,LY,NE,EG,ZW,MW,MZ,TZ,DZ} (commits 7cf0f8f6..f1a5ee43) + cartes/afrique-v10-fin.html (1.0 Mo) + cartes/afrique-v10-lod.html (1.4 Mo).
