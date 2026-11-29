@@ -1,2 +1,1 @@
-
-{"iso":"SN","nom_fr":"Sénégal","fin":{"octets":7802,"md5":"cb235be7b1b04a038f94f20107644766"},"lod":{"octets":10742,"md5":"a88ffab483558b75dd657ba8dae93cd1"},"version":"afrique-v10-2811 (pipeline Asie a1/alod)","a_venir":{"regions":"tracé des régions","departements":"tracé des départements","villes":"noms et positions des villes"}}
+{"iso":"SN","nom_fr":"Sénégal","fin":{"octets":100588,"md5":"6c1d6f04d4660fe1d11a18b7014329ca"},"lod":{"octets":104329,"md5":"8cb1190216e55ced249efbf9abd65d05"},"version":"afrique-v10-2811 (pipeline Asie a1/alod)","a_venir":{"regions":"tracé des régions","departements":"tracé des départements","villes":"noms et positions des villes"}}
