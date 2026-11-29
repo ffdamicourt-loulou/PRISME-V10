@@ -57,3 +57,12 @@ Vérifié BLANC->COUVERT (sondes winding) : Victoria, Malawi, Nasser, Kivu, Zamb
 CG (Congo-Brazzaville) : scanné, AUCUN trou terrestre >6 km2 (les blancs vus = océan + estuaire, normal).
 Finesse : Afrique = Asie (DP 0.0025, LOD L1 0.03/L2 0.008/L3 fin) ; EUROPE plus fine (anneaux admin exacts eps 0.0003). 53/53 packages ont 3 niveaux LOD.
 Repack + push GitHub : pays/{GH,UG,CD,ZM,KE,ET,BI,RW,SD,DJ,LY,NE,EG,ZW,MW,MZ,TZ,DZ} (commits 7cf0f8f6..f1a5ee43) + cartes/afrique-v10-fin.html (1.0 Mo) + cartes/afrique-v10-lod.html (1.4 Mo).
+\n
+## Tour 3 (fin) — Somalie, EH, Sahara Mali, LOD L1 plus fin
+- Somalie (SO) : relation OSM 192779 cassee (2 chaines, breches 11/24 km) -> SO reconstruit par union de 3 sources propres : bloc original hyperknot (GitHub) + Natural Earth Somalia + NE Somaliland (entite separee dans NE). 5 ps/1127 pts. Sondes 8 villes + ocean + voisins OK.
+- Sahara occidental (EH) : pays entier absent -> construit depuis OSM relation 2559126. 54e pays.
+- Sahara Mali : trou 67 598 km2 comble (ML +1 anneau, DZ +2).
+- Mweru ZM/TZ/CD, Madagascar nord, MZ micro, DJ golfe de Tadjoura : patches.
+- LOD L1 : tol 0.03 -> 0.012 (tue les liseres blancs du niveau monde). aflod + afpack rejoues pour les 54 pays.
+- Diagnostic cle : les trous Somalie des scans BORDKEEP etaient des slivers marins (cote plus a l'ouest qu'intuitivement) -> toujours verifier un BLANC contre une ville reelle avant patch.
+- Livre : 54 paquets pays/ + cartes/afrique-v10-fin.html (1,04 Mo) + cartes/afrique-v10-lod.html (792 Ko, DEC=2 pour passer la limite memoire 16 MiB du push ; le HTML plein 1,54 Mo ne passe pas).
