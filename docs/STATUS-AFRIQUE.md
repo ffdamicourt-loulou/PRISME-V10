@@ -75,3 +75,13 @@ Repack + push GitHub : pays/{GH,UG,CD,ZM,KE,ET,BI,RW,SD,DJ,LY,NE,EG,ZW,MW,MZ,TZ,
 - LOD MA : L1 216 / L2 300 / L3 5879 pts. aflod OK 54 pays. Cartes regenerees : fin 1 065 369 o ; lod 1 565 623 o ; d2 787 163 o.
 - Pousse GitHub : pays/MA (fin, lod, meta), cartes/afrique-v10-fin.html, cartes/afrique-v10-lod.html. Verifie raw 200 + md5.
 - Gain mesure : ~4x plus de points sur le Maroc propre, fidelite OSM maximale (plus de grille 220 m). Methodes generalisables aux 54 pays via mkmaroc.js (relations nationales) - mais chaque pays a ses pieges (fentes maritimes, enclaves, revendications).
+
+## Tour 6 — MISE A NIVEAU OSM EXACTE DES 54 PAYS (29/11 nuit)
+- Pipeline : 54 relations OSM via Nominatim (ids dans /home/user/work/afosm/dl.txt), XML /full telecharges (200 Mo), assemblage exact par IDs de noeuds avec regle de continuation angulaire (confluences degre 4) : tools/osmasm.py (remplace mkmaroc.js dont la jonction par coordonnees echouait sur les relations a confluences). 54/54 anneaux fermes, 0 fente, 1 corde (DZ 0.116 deg, desert Libye, 11.51E 23.24N).
+- mkblock.js DPTOL=0.000001 (anneaux exacts) : total ~1,03 M points fin vs ~196 k avant (x5 en moyenne ; LS x27, BJ/TG/GA x20). Cartes : fin 7,88 Mo, lod 8,28 Mo, fin-d2 514 Ko, lod-d2 732 Ko. Reponse a la doleance Asie/Europe 25 Mo vs 1,5 Mo.
+- PIEGE mkmaroc.js/osmasm v1 : anneau doublement ferme (r + [r[0]] alors que deja ferme) -> DP degenerere (2 pts, GW/SD a 0). Fix : ne refermer que si non ferme.
+- PIEGE DZ : relation Nominatim 157062 = FAUSSE (petit bloc en mer 39.5N) ; bonne relation Algerie = 192756.
+- Cas particuliers : MA et SO RESTAURES depuis backup (MA coupe WS valide tour 4 ; SO = union 3 sources NE tour 3, la relation OSM SO 192779 ne couvre pas le Somaliland). ZA : iles Marion/Prince Edward (lat -47) exclues du bloc. EG : relation OSM reellement pauvre (1160 pts, frontieres droites du desert) - limite source, pas algo. EH ok (2824 pts x10).
+- VALIDATION : probe54.py — 52 capitales OK (Nouakchott dans Tchad etait un typo de sonde : -13.2 et non +15.98 !), 12 points ocean reels OK, 0 auto-intersection (selfint.py) sur ET/SD/GH/TD/ZA/MZ/LS. Faux positifs precedents = sondes sur terre ((45,5) est en Ethiopie, (20,-25) au Kalahari...). LS dans ZA = modele enclave attendu ; EH dans MA = relation inclut WS revendique (bloc coupe).
+- Coutures Europe/Asie : les relations OSM exactes partagent les memes ways de frontiere -> tracés identiques des deux cotes, regle satisfaite naturellement.
+- Pousse GitHub : 18 lots x 3 pays (pays/ISO/{ISO-fin,ISO-lod}.json.gz.b64 + meta.json), cartes d2 (les cartes pleines 8 Mo depassent la limite memoire 16 MiB du connecteur push ; plein disponible en artefacts). Docs : STATUS + KNOWLEDGE Suite 84.
